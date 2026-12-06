@@ -110,12 +110,27 @@ I work across the full flow of a product: interfaces in React and Next.js, mobil
 </a>
 -->
 
-<div align="center">
+<table>
+  <tr>
+    <td>
 
-Public projects are being added. Browse the latest at
-**[github.com/arabylabtop-code?tab=repositories](https://github.com/arabylabtop-code?tab=repositories)**
+### Distributor Management Dashboard
 
-</div>
+An Arabic (RTL) web dashboard for managing the sales and distribution operations of a soft-drink distributor, from daily sales to customer debt and inventory.
+
+- **Live KPIs:** total daily sales, daily collections, outstanding customer debt, number of customers, issued invoices and delivery orders
+- **Reporting views:** top customers by purchase volume and sales distribution by village, shown as charts and tables
+- **Operations modules:** villages and areas, customers, orders and sales, invoices, financial collections, custody boxes, inventory and products, advanced reports
+- **Smart search** across customer name, phone, village, invoice number or debt, plus role-based access levels
+
+<!-- Add your real stack and repository link once published, for example:
+<img src="https://img.shields.io/badge/HTML-0b1220?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML" />
+<a href="https://github.com/arabylabtop-code/REPO_NAME">View repository</a>
+-->
+
+    </td>
+  </tr>
+</table>
 
 ---
 
