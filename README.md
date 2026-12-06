@@ -118,7 +118,7 @@ I work across the full flow of a product: interfaces in React and Next.js, mobil
 
 An Arabic (RTL) web dashboard for managing the sales and distribution operations of a soft-drink distributor, from daily sales to customer debt and inventory.
 
-<img src="assets/dashboard.png" alt="Distributor Management Dashboard screenshot" width="100%" />
+<img src="/dashboard.png" alt="Distributor Management Dashboard screenshot" width="100%" />
 
 - **Live KPIs:** total daily sales, daily collections, outstanding customer debt, number of customers, issued invoices and delivery orders
 - **Reporting views:** top customers by purchase volume and sales distribution by village, shown as charts and tables
