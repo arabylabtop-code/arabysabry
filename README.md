@@ -1,12 +1,12 @@
 <!-- 
-  GitHub profile README for Jacklien Kamal.
+  GitHub profile README for arabysabry.
   Stats widgets use the username below. If your final GitHub username is different,
   find and replace "arabylabtop-code" with it (the profile repo must be named exactly like your username).
 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,100:0ea5e9&height=210&section=header&text=Jacklien%20Kamal&fontSize=46&fontColor=ffffff&fontAlignY=40&desc=Frontend%20%26%20React%20Native%20Developer&descSize=18&descColor=cbd5e1&descAlignY=62" alt="Jacklien Kamal - Frontend and React Native Developer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,100:0ea5e9&height=210&section=header&text=arabysabry&fontSize=46&fontColor=ffffff&fontAlignY=40&desc=Frontend%20%26%20React%20Native%20Developer&descSize=18&descColor=cbd5e1&descAlignY=62" alt="arabysabry - Frontend and React Native Developer" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3500&pause=1500&color=38BDF8&center=true&vCenter=true&width=620&lines=React+%C2%B7+Next.js+%C2%B7+React+Native;TypeScript+%C2%B7+Node.js+%C2%B7+PostgreSQL;3%2B+years+building+web+and+mobile+products" alt="Typing animation" />
 
@@ -22,7 +22,7 @@
 
 ## About
 
-I'm **Jacklien Kamal**, a Frontend and React Native developer with **3+ years of experience** building web and mobile applications.
+I'm **arabysabry**, a Frontend and React Native developer with **3+ years of experience** building web and mobile applications.
 
 I work across the full flow of a product: interfaces in React and Next.js, mobile apps in React Native, and the APIs and data layer behind them with Node.js, Express, Firebase and PostgreSQL. I care about readable code, predictable state, and interfaces that stay fast as they grow.
 
